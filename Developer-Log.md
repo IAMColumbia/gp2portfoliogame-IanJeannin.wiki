@@ -13,3 +13,4 @@ How is the game structured and why did you structure it like that?<br>
 What still doesn't work, what could work better?<br>
 * BeatSpawner controls a lot of variables and could be refactored to more easily allow access<br>
 * Attack scripts can be abstracted further
+* EnemyManager can be refactored to use ObjectPool
